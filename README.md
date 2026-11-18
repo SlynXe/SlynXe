@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  I am a full stack developer. I have experience with PHP, Java, JS, HTML, TS, and I'm always willing to learn new things! I am 17 years old and I live in France!
+  I am a full stack developer. I have experience with PHP, Java, JS, HTML, TS, and I'm always willing to learn new things! I am 18 years old and I live in France!
 </p>
 
 <br>
