@@ -1,53 +1,73 @@
-<h1 align="center"><b>Hey there</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
 <p align="center">
-  <a href="https://slynxe.fr"><img src="https://readme-typing-svg.demolab.com?font=Playwrite+Italia+Moderna&pause=1000&color=0CF7ED&center=true&random=false&width=435&lines=Slynxe%2C+French+full-stack+dev" alt="Typing SVG" /></a>
-</p>
-
-<br>
-
-<p align="center">
-  🚀 <b>About me</b>
-</p>
-
-<p align="center">
-  I am a full stack developer. I have experience with PHP, Java, JS, HTML, TS, and I'm always willing to learn new things! I am 18 years old and I live in France!
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://slynxe.fr" target="_blank">    <img src="https://img.shields.io/badge/Visit%20My%20Website-slynxe.fr-0CF7ED?style=for-the-badge&logo=safari&logoColor=white&labelColor=121011" alt="Website" />
+  <a href="https://slynxe.fr">
+    <img src="./assets/banner.svg" width="100%" alt="SlynXe, self-taught developer: web, bots, homelab, cybersecurity" />
   </a>
 </p>
-
-<br>
-<hr>
-<br>
-
-<h2 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"><b> Skills</b></h2>
-
-<br>
-
+ 
 <p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <a href="https://slynxe.fr"><img src="https://img.shields.io/badge/slynxe.fr-a45fe6?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
+  <a href="https://x.com/iAmSlynXe"><img src="https://img.shields.io/badge/@iAmSlynXe-17101f?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:slynxe@slynxe.fr"><img src="https://img.shields.io/badge/slynxe@slynxe.fr-17101f?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
-
+ 
+<br>
+ 
+### 👋 Hey, I'm Esteban
+ 
+A self-taught developer from France, 18 years old. I started coding around 11 and I'm still having just as much fun (probably more).
+ 
+I love automating things, even when building the automation takes longer than the task itself ^^'<br>
+Currently learning **cybersecurity**, and always up for something new.
+ 
+<br>
+ 
+### 🛠️ What I'm up to
+ 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🤖 Snix</h4>
+      A multi-purpose Discord bot, focused on server protection and community management.
+      <br><br>
+      <a href="https://snixbot.xyz/"><b>Discover Snix →</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏠 Homelab</h4>
+      An old PC I refurbished myself (i3-2310M, 4 GB DDR3) running Windows Server and Docker, with private networking over Tailscale. It runs like a charm 👌
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌐 Web apps</h4>
+      Modern web applications with intuitive interfaces and solid architecture, built with HTML, CSS, JavaScript and Node.js.
+    </td>
+  </tr>
+</table>
+ 
+<br>
+ 
+### 🧰 Toolbox
+ 
+**Languages**
+ 
+<img src="https://skillicons.dev/icons?i=java,js,ts,nodejs,php,py,lua,html,css" alt="Java, JavaScript, TypeScript, Node.js, PHP, Python, Lua, HTML, CSS" />
+ 
+**Frameworks & databases**
+ 
+<img src="https://skillicons.dev/icons?i=spring,mysql,mongodb" alt="Spring, MySQL, MongoDB" />
+ 
+**Infra & tools**
+ 
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,windows,git,github,vscode,blender" alt="Docker, Cloudflare, Windows Server, Git, GitHub, VS Code, Blender" />
+ 
+<br>
+ 
+### ⚡ Away from the code
+ 
+I also like squeezing every last drop out of hardware: my **Ryzen 7 5700X @ 4.8 GHz + RTX 5060 Ti 16 GB** combo holds [**#1 in France and #29 worldwide on 3DMark Time Spy**](https://www.3dmark.com/search#advanced?test=spy%20P&cpuId=2964&gpuId=1710&gpuCount=0&gpuType=ALL&deviceType=ALL&storageModel=ALL&modelId=&showRamDisks=false&memoryChannels=0&country=&scoreType=overallScore&hofMode=false&showInvalidResults=false&freeParams=&minGpuCoreClock=&maxGpuCoreClock=&minGpuMemClock=&maxGpuMemClock=&minCpuClock=&maxCpuClock=) for that configuration.
+ 
+<br>
+ 
+---
+ 
 <p align="center">
-  <!-- Databases -->
-  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-<p align="center">
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <i>Want to talk projects, collaborate, or just chat? <a href="mailto:slynxe@slynxe.fr">Drop me a line.</a></i>
 </p>
