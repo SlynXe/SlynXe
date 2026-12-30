@@ -25,17 +25,25 @@ Currently learning **cybersecurity**, and always up for something new.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🤖 Snix</h4>
       A multi-purpose Discord bot, focused on server protection and community management.
       <br><br>
       <a href="https://snixbot.xyz/"><b>Discover Snix →</b></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h4>👀 Vigie</h4>
+      A self-hosted dashboard and monitoring tool for a home server: service home page, uptime monitors, system and Docker metrics, and alerts. One small Go binary.
+      <br><br>
+      <a href="https://github.com/SlynXe/Vigie"><b>Discover Vigie →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🏠 Homelab</h4>
       An old PC I refurbished myself (i3-2310M, 4 GB DDR3) running Ubuntu Server 24.04 and Docker, with private networking over Tailscale. It runs like a charm 👌
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🌐 Web apps</h4>
       Modern web applications with intuitive interfaces and solid architecture, built with HTML, CSS, JavaScript and Node.js.
     </td>
